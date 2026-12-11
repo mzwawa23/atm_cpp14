@@ -33,6 +33,12 @@
             "group": "build"
         },
         {
+            "label": "Upload results to DTP",
+            "type": "shell",
+            "command": "bash -c 'cpptestcov report dtp -root . -settings cpptestct.properties .coverage build/atm_cpp14.xml -property report.coverage.images=AllCov;GtestCov'",
+            "group": "build"
+        },
+        {
             "label": "Delete feature branch in repository",
             "type": "shell",
             "command": "bash -c 'git branch -D feature_branch_1;git push origin --delete feature_branch_1;'",

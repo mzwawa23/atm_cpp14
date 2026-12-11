@@ -1,10 +1,16 @@
+#ifdef PARASOFT_CPPTEST
+#include "cpptest/gtest.h"
+#else
 #include "gtest/gtest.h"
+#endif
+
 #include "Account.hxx"
 #include "Bank.hxx"
 
 
 TEST(Bank, addAccount) {
   ::testing::Test::RecordProperty("req", "ATM-516");
+  ::testing::Test::RecordProperty("cpptest_filename", __FILE__);
   Bank theBank;
   Account * acct = theBank.addAccount();
   ASSERT_TRUE(nullptr != acct);
@@ -12,6 +18,7 @@ TEST(Bank, addAccount) {
 
 TEST(Bank, addAccountMultiple) {
   ::testing::Test::RecordProperty("req", "ATM-516");
+  ::testing::Test::RecordProperty("cpptest_filename", __FILE__);
   int count = 10;
   Bank theBank;
   for (int i = 0; i < count; i ++) {
@@ -23,6 +30,7 @@ TEST(Bank, addAccountMultiple) {
 
 TEST(Bank, getAccount_1) {
   ::testing::Test::RecordProperty("req", "ATM-515");
+  ::testing::Test::RecordProperty("cpptest_filename", __FILE__);
   int num = 0;
   string password = "";
   Bank theBank;
@@ -33,6 +41,7 @@ TEST(Bank, getAccount_1) {
 
 TEST(Bank, getAccount_2) {
   ::testing::Test::RecordProperty("req", "ATM-515");
+  ::testing::Test::RecordProperty("cpptest_filename", __FILE__);
   int num = 0;
   string password = "";
   Bank theBank;
@@ -43,6 +52,7 @@ TEST(Bank, getAccount_2) {
 
 TEST(Bank, getAccount_3) {
   ::testing::Test::RecordProperty("req", "ATM-515");
+  ::testing::Test::RecordProperty("cpptest_filename", __FILE__);
   int num = 0;
   string password = "test";
   Bank theBank;

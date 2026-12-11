@@ -3,7 +3,7 @@
 	"servers": {
 		"my-mcp-server-cpptest_std": {
 			"type": "stdio",
-			"command": "/opt/parasoft/cpptest_std/cpptest/integration/mcp/cpptestmcp",
+			"command": "/opt/parasoft/cpptest_std/integration/mcp/cpptestmcp",
 			"args": []
 		},
 		"my-mcp-server-cpptest-ct": {
@@ -11,11 +11,10 @@
 			"command": "/opt/parasoft/cpptest-ct/integration/mcp/cpptestmcp",
 			"args": []
 		},
-		"cpptest-ct_2": {
-			"type": "stdio",
-			"command": "/home/marcin/parasoft/cpptest-ct/integration/mcp/cpptestmcp",
-			"args": []
-		}
+		"dtp": {
+     		"url": "http://10.9.20.152:8080/grs/mcp/sse",
+    	  	"headers": {"Authorization": "Basic YWRtaW46YWRtaW4="}
+   			}
 	},
 	"inputs": []
 }
